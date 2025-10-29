@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saborize - Início</title>
+    <!-- Usaremos um novo CSS para o dashboard -->
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho Superior -->
+    <header class="main-header">
+        <div class="logo-area">
+            <img src="https://i.imgur.com/gK9xS4i.png" alt="Logo Saborize" class="header-logo">
+            <span>SABORIZE A VIDA FITNESS</span>
+        </div>
+        <div class="user-menu">
+            <img src="https://i.imgur.com/mJg3a2F.png" alt="Avatar do Usuário" class="user-avatar">
+            <div class="user-info">
+                <span id="header-user-name">Mariana Ramos</span>
+                <p>Amante de culinária fitness</p>
+            </div>
+            <i class="fas fa-search icon"></i>
+            <i class="fas fa-cog icon"></i>
+            <i class="fas fa-sign-out-alt icon" id="logout-button"></i>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal da Página -->
+    <main class="dashboard-container">
+        <!-- Coluna Esquerda: Perfil e Navegação -->
+        <aside class="sidebar">
+            <div class="profile-card">
+                <div class="profile-avatar-large">MR</div>
+                <h2 id="sidebar-user-name">Mariana Ramos</h2>
+                <p>Objetivo: ganhar massa magra - Low-carb preferido</p>
+                <div class="profile-stats">
+                    <div>
+                        <span>12</span>
+                        <p>Treinos</p>
+                    </div>
+                    <div>
+                        <span>8</span>
+                        <p>Receitas</p>
+                    </div>
+                </div>
+                <div class="sidebar-nav">
+                    <a href="#" class="nav-item active"><i class="fas fa-utensils"></i> Minhas receitas</a>
+                    <a href="#" class="nav-item"><i class="fas fa-dumbbell"></i> Novo Treino</a>
+                    <a href="#" class="nav-item"><i class="fas fa-user-friends"></i> Adicionar amigo</a>
+                    <a href="#" class="nav-item"><i class="fas fa-cog"></i> Configurações</a>
+                </div>
+            </div>
+            <div class="tips-card">
+                <h3>Dicas rápidas</h3>
+                <p>Combine proteínas magras com vegetais folhosos. Use a IA para criar pratos com o que você tem em casa.</p>
+            </div>
+        </aside>
+
+        <!-- Coluna Direita: Conteúdo Principal -->
+        <section class="main-content">
+            <!-- Barra de Navegação Secundária -->
+            <nav class="content-nav">
+                <div class="nav-section">
+                    <img src="https://i.imgur.com/k6jLgDw.png" alt="Fit & Cozinha">
+                    <div>
+                        <h4>Fit & Cozinha</h4>
+                        <p>Treino, Alimentação, Comunidade</p>
+                    </div>
+                </div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar receitas, ingredientes ou...">
+                    <button class="btn-explore">Explorar</button>
+                    <button class="btn-generate-ia">Gerar Receita com IA</button>
+                </div>
+            </nav>
+
+            <!-- Seção de Destaque -->
+            <div class="highlight-section">
+                <div class="highlight-text">
+                    <h3>Descubra receitas práticas para o seu treino</h3>
+                    <p>Gere receitas a partir dos ingredientes que você tem e planeje-as ao seu plano de alimentação.</p>
+                    <div class="author">
+                        <img src="https://i.imgur.com/mJg3a2F.png" alt="Ana CozinhaFit">
+                        <span>Ana CozinhaFit <span>Há 2 horas • Pós-treino</span></span>
+                    </div>
+                </div>
+                <div class="highlight-actions">
+                    <button class="btn-generate-now">Gerar Receitas Agora</button>
+                    <button class="btn-explore-recipes">Explorar Receitas</button>
+                </div>
+            </div>
+            
+            <!-- Listagem de Receitas (da terceira imagem ) -->
+            <div class="recipes-list">
+                <div class="recipe-item" style="background-image: url('https://i.imgur.com/s6h5gYg.jpg' );">
+                    <div class="recipe-info">
+                        <h4>Taça Proteica com Figos</h4>
+                        <p>Cremoso com cacau, figos frescos e chocolate amargo.</p>
+                    </div>
+                </div>
+                <div class="recipe-item" style="background-image: url('https://i.imgur.com/3h03YxO.jpg' );">
+                    <div class="recipe-info">
+                        <h4>Frango Grelhado com Legumes</h4>
+                        <p>Prato completo: peito de frango, batata assada e abobrinha.</p>
+                    </div>
+                </div>
+                <!-- Adicione mais receitas aqui se desejar -->
+            </div>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
