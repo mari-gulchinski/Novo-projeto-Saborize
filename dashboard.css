@@ -122,13 +122,13 @@ body {
 
 /* Seção de Destaque */
 .highlight-section {
-    background: url('https://i.imgur.com/2s4q2eR.jpg' ) no-repeat center center/cover;
+    background: url('fundo.png' ) no-repeat center center/cover;
     border-radius: 15px;
     padding: 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: var(--dark-text);
+    color: var(--background-color);
 }
 .highlight-text h3 { font-size: 22px; max-width: 350px; margin-bottom: 10px; }
 .highlight-text p { max-width: 400px; margin-bottom: 20px; font-size: 14px; }
